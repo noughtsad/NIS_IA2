@@ -1,0 +1,15 @@
+┌──(kali㉿kali)-[~]
+└─$ spiderfoot -l 127.0.0.1:5001
+
+*************************************************************
+ Use SpiderFoot by starting your web browser of choice and 
+ browse to http://127.0.0.1:5001/
+*************************************************************
+
+2026-03-30 13:54:37,495 [INFO] sf : Starting web server at 127.0.0.1:5001 ...
+2026-03-30 13:54:37,502 [WARNING] sf : 
+********************************************************************
+Warning: passwd file contains no passwords. Authentication disabled.
+Please consider adding authentication to protect this instance!
+Refer to https://www.spiderfoot.net/documentation/#security.
+********************************************************************

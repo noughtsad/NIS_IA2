@@ -1,0 +1,11 @@
+# All Apache servers in India
+apache country:IN
+
+# Open MongoDB databases
+product:MongoDB port:27017
+
+# Devices with default Cisco login
+cisco "default password" port:23
+
+# Webcams running MJPEG streams
+title:"webcam" has_screenshot:true
